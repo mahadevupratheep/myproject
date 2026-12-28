@@ -1,2 +1,2 @@
-FROM ngix
-COPY index.html /usr/share/ngix/html/
+FROM nginx
+COPY index.html /usr/share/nginx/html/
